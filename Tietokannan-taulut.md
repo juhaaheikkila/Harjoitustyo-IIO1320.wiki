@@ -31,7 +31,6 @@ Tietokannan taulut:
 * DepartmentID
 * DocumentType
 * StartNumber
-* AutomaticNumbering
 
 **RunningIndex**
 * CompanyID
@@ -40,3 +39,9 @@ Tietokannan taulut:
 * Year
 * RunningNumber
 
+**Parameters**
+* ReminderInterval
+* ReminderMessageBody
+* ReminderMessageTitle
+* Accounts
+* AutomaticNumbering
