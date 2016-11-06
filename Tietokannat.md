@@ -1,5 +1,5 @@
-# Tietokannan taulut:
-Tosite JE:
+Tietokannan taulut:
+**Tosite JE:**
 * JEPeriod
 * JEType
 * JENumber
@@ -11,12 +11,12 @@ Tosite JE:
 
 **Yritys Company:**
 * ID
-** Name
-** Departments
-** Approvers
-** HomeCurrency
-
-User
 * Name
-* Email
+* Departments
+* Approvers
+* HomeCurrency
+
+**User**
+* UserName
+* UserEmail
 
