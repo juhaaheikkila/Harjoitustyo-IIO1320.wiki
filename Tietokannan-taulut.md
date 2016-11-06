@@ -7,23 +7,36 @@ Tietokannan taulut:
 * JEDate
 * JECompanyID
 * JEAuthor
-* JEDepartment
+* JEDepartmentID
 * JEHeaderText
 * JECurrency
 * JECurrencyRate
 * JEFurtherInformation
 
 **Yritys Company:**
-* CompanyID
-* CompanyName
-* CompanyDepartments
-* CompanyApprovers
-* CompanyHomeCurrency
+* ID
+* Name
+* Departments
+* Approvers
+* HomeCurrency
+
 
 **User**
-* UserName
-* UserEmail
-* UserRoles
+* Name
+* Email
+* Roles
 
+**Index**
+* CompanyID
+* DepartmentID
+* DocumentType
+* StartNumber
+* AutomaticNumbering
 
+**RunningIndex**
+* CompanyID
+* DepartmentID
+* DocumentType
+* Year
+* RunningNumber
 
