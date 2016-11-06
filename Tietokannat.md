@@ -1,4 +1,4 @@
-Tietokannan taulut:
+# Tietokannan taulut:
 Tosite JE:
 * JEPeriod
 * JEType
@@ -9,8 +9,8 @@ Tosite JE:
 * JEDepartment
 
 
-*Yritys Company*
-** ID
+**Yritys Company:**
+* ID
 ** Name
 ** Departments
 ** Approvers
