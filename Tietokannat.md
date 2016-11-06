@@ -1,18 +1,18 @@
 Tietokannan taulut:
 Tosite JE:
-*JEPeriod
-*JEType
-*JENumber
-*JEDate
-*JECompanyID
-*JEAuthor
-*JECompany
+* JEPeriod
+* JEType
+* JENumber
+* JEDate
+* JECompanyID
+* JEAuthor
+* JEDepartment
 
 
-* Yritys Company
+*Yritys Company*
 ** ID
 ** Name
-** Companies
+** Departments
 ** Approvers
 ** HomeCurrency
 
