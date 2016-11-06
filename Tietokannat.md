@@ -8,16 +8,22 @@ Tietokannan taulut:
 * JECompanyID
 * JEAuthor
 * JEDepartment
-
+* JEHeaderText
+* JECurrency
+* JECurrencyRate
+* JEFurtherInformation
 
 **Yritys Company:**
-* ID
-* Name
-* Departments
-* Approvers
-* HomeCurrency
+* CompanyID
+* CompanyName
+* CompanyDepartments
+* CompanyApprovers
+* CompanyHomeCurrency
 
 **User**
 * UserName
 * UserEmail
+* UserRoles
+
+
 
