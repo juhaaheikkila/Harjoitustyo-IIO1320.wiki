@@ -1,4 +1,5 @@
 Tietokannan taulut:
+
 **Tosite JE:**
 * JEPeriod
 * JEType
