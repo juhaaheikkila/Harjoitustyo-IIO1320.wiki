@@ -1,7 +1,7 @@
 Tietokannan taulut:
 * Tosite JE
-1 JEPeriod
-2 JEType
+* * JEPeriod
+* * JEType
 3 JENumber
 4 JEDate
 5 JECompanyID
