@@ -1,12 +1,12 @@
 Tietokannan taulut:
 * Tosite JE
-** JEPeriod
-** JEType
-** JENumber
-** JEDate
-** JECompanyID
-** JEAuthor
-** 
+1 JEPeriod
+2 JEType
+3 JENumber
+4 JEDate
+5 JECompanyID
+6 JEAuthor
+7 JECompany
 
 
 * Yritys Company
