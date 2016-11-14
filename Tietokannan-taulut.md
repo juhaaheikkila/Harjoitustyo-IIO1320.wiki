@@ -1,17 +1,38 @@
-Tietokannan taulut:
+Data structure:
 
-**Tosite JE:**
-* JEPeriod
-* JEType
-* JENumber
-* JEDate
-* JECompanyID
-* JEAuthor
-* JEDepartmentID
-* JEHeaderText
-* JECurrency
-* JECurrencyRate
-* JEFurtherInformation
+**Journal entry document:**
+* period
+* type
+* number
+* date
+* companyid
+* Author
+* departmentid
+* headertext
+* currency
+* currencyRate
+* furtherinformation
+* totaldebet
+* totalcredit
+* totaltax
+
+
+**JE document row:**
+* rownumber
+* account
+* debet/credit
+* description
+* amount
+* taxcode
+* taxamount
+
+
+** Tax Codes **
+* taxcode
+* amount
+* type
+* description
+
 
 **companies/company:**
 * id
@@ -31,22 +52,25 @@ Tietokannan taulut:
 * roles/role
 * roles/role
 
-**Index**
-* CompanyID
-* DepartmentID
-* DocumentType
-* StartNumber
 
-**RunningIndex**
-* CompanyID
-* DepartmentID
-* DocumentType
-* Year
-* RunningNumber
+**Indexes**
+* companyid
+* departmentid
+* documenttype
+* startnumber
+
+
+**RunningIndexes**
+* companyid
+* departmentid
+* documenttype
+* year
+* runningnumber
+
 
 **Parameters**
-* ReminderInterval
-* ReminderMessageBody
-* ReminderMessageTitle
-* Accounts
-* AutomaticNumbering
+* reminderinterval
+* remindermessagebody
+* remindermessagetitle
+* accounts
+* automaticnumbering
