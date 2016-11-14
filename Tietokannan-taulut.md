@@ -16,6 +16,7 @@ Tietokannan taulut:
 **companies/company:**
 * id
 * name
+* address
 * departments/department
 * departments/department
 * approvers/approver
