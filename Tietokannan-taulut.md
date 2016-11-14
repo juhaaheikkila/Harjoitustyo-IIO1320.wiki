@@ -27,7 +27,7 @@ Data structure:
 * taxamount
 
 
-** Tax Codes **
+**tax codes**
 * taxcode
 * amount
 * type
@@ -53,14 +53,14 @@ Data structure:
 * roles/role
 
 
-**Indexes**
+**indexes**
 * companyid
 * departmentid
 * documenttype
 * startnumber
 
 
-**RunningIndexes**
+**runningindexes**
 * companyid
 * departmentid
 * documenttype
@@ -68,7 +68,7 @@ Data structure:
 * runningnumber
 
 
-**Parameters**
+**parameters**
 * reminderinterval
 * remindermessagebody
 * remindermessagetitle
