@@ -13,18 +13,22 @@ Tietokannan taulut:
 * JECurrencyRate
 * JEFurtherInformation
 
-**Yritys Company:**
-* ID
-* Name
-* Departments
-* Approvers
-* HomeCurrency
+**companies/company:**
+* id
+* name
+* departments/department
+* departments/department
+* approvers/approver
+* approvers/approver
+* homecurrency
 
 
-**User**
-* Name
-* Email
-* Roles
+**users/user**
+* id
+* name
+* email
+* roles/role
+* roles/role
 
 **Index**
 * CompanyID
