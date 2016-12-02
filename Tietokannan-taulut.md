@@ -1,30 +1,38 @@
 Data structure:
 
 **Journal entry document:**
+* id
+* status
 * period
-* type
-* number
+* documenttype
+* documentnumber
 * date
-* companyid
-* Author
-* departmentid
+* companycode
+* companyname
+* author
+* department
 * headertext
+* homecurrency
 * currency
-* currencyRate
-* furtherinformation
+* currencyrate
+* information
 * totaldebet
 * totalcredit
 * totaltax
 
 
 **JE document row:**
-* rownumber
+* id
+* company
 * account
-* debet/credit
-* description
-* amount
-* taxcode
-* taxamount
+* debetcredit
+* project
+* dim1
+* element
+* total
+* country
+* vatcode
+* reference
 
 
 **tax codes**
@@ -36,18 +44,21 @@ Data structure:
 
 **companies/company:**
 * id
+* code
 * name
 * address
-* departments/department
-* departments/department
-* approvers/approver
-* approvers/approver
 * homecurrency
-
+* approvers/approver
+* approvers/approver
+* departments/department
+* departments/department
 
 **users/user**
 * id
-* name
+* username
+* firstname
+* lastname
+* department
 * email
 * roles/role
 * roles/role
