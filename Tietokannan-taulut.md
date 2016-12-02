@@ -19,6 +19,7 @@ Data structure:
 * totaldebet
 * totalcredit
 * totaltax
+* rows / row
 
 
 **JE document row:**
