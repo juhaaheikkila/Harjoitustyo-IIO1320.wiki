@@ -1,6 +1,6 @@
 Muistiotositteet-tietokannan toteutus ASP.NET:llä.
 
-Tiedot tallennetaan xml-tiedostoihin.
+Tiedot tallennetaan xml-tiedostoihin. Tämä .net-mäki olisi ollut vielä paljon jyrkempi, jos (my)sql-kantaa olisi käytetty.
 
 Yhteinen masterpage: 0.Site.Master
 * layout
@@ -12,8 +12,7 @@ Sivut 2.Users.aspx-, 3.Companies.aspx-, 4.Log-, 5.Vat codes- ja 9.JE -lomakkeill
 * tietojen syöttö/käsittely
 * listaukset (näkymät)
 
-
-
+*Sovelluksen käyttäjätunnus on nyt kovakoodattuna web.confgig-tiedostossa. Vastaavalla käyttäjätunnuksella pitää löytyä käyttäjä myös users.xml tiedostosta.*
 
 
 
