@@ -8,7 +8,7 @@ Nyt toimii:
 * Tarvittavat asetukset, säädettävissä, käytössä
 * JE tietojen käsittely, lisäys, rivien tuonti toimii.
 
-Mutta *todo / kehitettävää* olisi:
+**Mutta todo / kehitettävää olisi:**
 * oikea tietokanta käyttöön
 * tositteella riveistä verojen laskenta
 * tositteeen tuloste
