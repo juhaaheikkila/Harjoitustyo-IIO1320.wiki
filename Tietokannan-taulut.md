@@ -19,7 +19,8 @@ Data structure:
 * totaldebet
 * totalcredit
 * totaltax
-* rows / row
+* row[s]
+* status[es]
 
 
 **JE document row:**
@@ -35,36 +36,43 @@ Data structure:
 * vatcode
 * reference
 
+**JE document status:**
+* id
+* status
+* username
+* date
+* message
 
-**tax codes**
-* taxcode
-* amount
-* type
+**JE VAT codes**
+* id
+* status
+* code
 * description
+* percentage
+* inputoutput
 
 
 **companies/company:**
 * id
+* status
 * code
 * name
 * address
 * homecurrency
-* approvers/approver
-* approvers/approver
-* departments/department
-* departments/department
+* approver[s]
+* department[s]
 
 **users/user**
 * id
+* status
 * username
 * firstname
 * lastname
 * department
 * email
-* roles/role
-* roles/role
+* role[s]
 
-
+TODO!!
 **indexes**
 * companyid
 * departmentid
