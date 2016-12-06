@@ -6,12 +6,12 @@ Vanhalle Lotus Notes-koodarille haasteellista tehtävää.
 Nyt toimii:
 * Navigointi
 * Tarvittavat asetukset, säädettävissä, käytössä
-* JE tietojen käsittely, lisäys, rivien tuonti toimii.
+* JE tietojen käsittely, lisäys, rivien tuonti
 
 **Mutta todo / kehitettävää olisi:**
 * oikea tietokanta käyttöön
 * tositteella riveistä verojen laskenta
-* tositteeen tuloste
+* tositteen tuloste
 * sähköpostit tekijä/hyväksyjä/siirtäjä
 * sap/baan/.. siirrot/tarvittavat asetukset
 * tositenumeroinnit vuosi/yritys
