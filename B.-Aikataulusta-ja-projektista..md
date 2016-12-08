@@ -1,5 +1,5 @@
 Toteutus otona vkl + iltapuhteena.
-Nyt arvio käytetystä työajasta on 6 - 7 htpv.
+Nyt arvio käytetystä työajasta on 6 - 8 htpv.
 
 Vanhalle Lotus Notes-koodarille haasteellista tehtävää.
 
