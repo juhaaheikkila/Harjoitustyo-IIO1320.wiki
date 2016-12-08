@@ -10,10 +10,10 @@ Nyt toimii:
 
 **Mutta todo / kehitettävää olisi:**
 * oikea tietokanta käyttöön
+* käyttäjä- / käyttöoikeudet oikein
 * tositteella riveistä verojen laskenta
 * tositteen tuloste
 * sähköpostit tekijä/hyväksyjä/siirtäjä
-* sap/baan/.. siirrot/tarvittavat asetukset
 * tositenumeroinnit vuosi/yritys
 * haku-toiminnot
-* 
+* sap/baan/.. siirrot/tarvittavat asetukset oikeassa sovelluksessa
